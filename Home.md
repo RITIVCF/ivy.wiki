@@ -1,6 +1,8 @@
 Welcome to the Ivy wiki!
 
 # Branching Policy
+Using [this](http://nvie.com/posts/a-successful-git-branching-model/) branching process as a reference for specifics. At some point, I will include the example commands here as a reference.
+
 Types of branches:
 <ol>
   <li>Master</li>
