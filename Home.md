@@ -23,6 +23,6 @@ Types of branches:
 ## What to do:
 Prefix all branches (not master or development) with either <b>release-</b>, <b>feature-</b>, and <b>hotfix-</b>.
 ### Releases:
-Releases will take the form of "vX.X".
+Releases will take the form of "vX.X.0".
 ### Hotfixes:
 Releases will take the form of "vX.X.X".
