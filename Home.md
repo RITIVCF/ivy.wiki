@@ -25,4 +25,4 @@ Prefix all branches (not master or development) with either <b>release-</b>, <b>
 ### Releases:
 Releases will take the form of "vX.X.0".
 ### Hotfixes:
-Releases will take the form of "vX.X.X".
+Releases will take the form of "vX.X.X+1".
