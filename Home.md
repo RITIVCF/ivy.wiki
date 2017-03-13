@@ -9,6 +9,8 @@ B -> Minor Release
 
 C -> Hotfixes
 
+Name -> Developer First Name
+
 # Branching Policy
 Using [this](http://nvie.com/posts/a-successful-git-branching-model/) branching process as a reference for specifics. At some point, I will include the example commands here as a reference.
 
