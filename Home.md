@@ -1,7 +1,7 @@
 Welcome to the Ivy wiki!
 
 # Versioning
-vA.B.C
+vA.B.C_Name
 
 A -> Major Release
 
@@ -25,4 +25,4 @@ Prefix all branches (not master or development) with either <b>release-</b>, <b>
 ### Releases:
 Releases will take the form of "vX.X.0".
 ### Hotfixes:
-Releases will take the form of "vX.X.X+1".
+Hotfixes will take the form of "vX.X.X+1_Name".
